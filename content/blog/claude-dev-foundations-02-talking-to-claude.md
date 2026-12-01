@@ -1059,7 +1059,7 @@ asyncio.run(main())
 
 ## এরপর কী · What's next
 
-Course 1 এখানে শেষ। HaatBot এখন উত্তর দেয়, উদাহরণ থেকে format শেখে, উত্তর stream করে, আর ভিড়ের সময় অনেক call একসাথে সামলায়। পরের post **Claude Dev Foundations #03: Production Prompts**-এ Course 2 শুরু: HaatBot-এর আসল system prompt, XML tag, output-এর সীমা, আর একটা দুর্বল prompt ধাপে ধাপে ঠিক করা।
+Course 1 এখানে শেষ। HaatBot এখন উত্তর দেয়, উদাহরণ থেকে format শেখে, উত্তর stream করে, আর ভিড়ের সময় অনেক call একসাথে সামলায়। পরের post **[Claude Dev Foundations #03: Production Prompts](/blog/claude-dev-foundations-03-production-prompts)**-এ Course 2 শুরু: HaatBot-এর আসল system prompt, XML tag, output-এর সীমা, আর একটা দুর্বল prompt ধাপে ধাপে ঠিক করা।
 
 *In English: Course 1 is done; post #03 starts Course 2 with HaatBot's real system prompt, XML tags, output limits, and fixing a weak prompt.*
 
