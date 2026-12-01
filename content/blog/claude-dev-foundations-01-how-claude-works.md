@@ -1058,7 +1058,7 @@ print(label.strip(), "->", reply)
 
 ## এরপর কী · What's next
 
-চারটা ভিত্তি এখন হাতে: token, context বাজেট, sampling, আর model ও effort। পরের post **Claude Dev Foundations #02: Talking to Claude**-এ HaatBot প্রথমবার সত্যিকারের প্রশ্নের উত্তর দেবে: "আমার order কোথায়?" সেখানে দেখব zero, one আর multi-shot prompt, SDK বনাম REST, আর streaming।
+চারটা ভিত্তি এখন হাতে: token, context বাজেট, sampling, আর model ও effort। পরের post **[Claude Dev Foundations #02: Talking to Claude](/blog/claude-dev-foundations-02-talking-to-claude)**-এ HaatBot প্রথমবার সত্যিকারের প্রশ্নের উত্তর দেবে: "আমার order কোথায়?" সেখানে দেখব zero, one আর multi-shot prompt, SDK বনাম REST, আর streaming।
 
 *In English: next, in post #02, HaatBot makes its first real API call, and we cover shot prompting, SDK vs REST, and streaming.*
 
