@@ -290,4 +290,23 @@ export const achievements: Achievement[] = [
     featured: true,
     detailsFile: "iut-ict-fest-iupc-2026.ts",
   },
+  {
+    id: "mu-cse-fest-iupc-2026",
+    title: "MU CSE Fest 2026 Inter University Programming Contest",
+    date: "2026-12-05",
+    teamName: "DU_Artemis",
+    rank: 5,
+    totalTeams: 111,
+    problemsSolved: 4,
+    category: "Programming Contest",
+    organizer: "CSE Society, Metropolitan University",
+    location: "Metropolitan University, Sylhet",
+    description:
+      "Team DU_Artemis secured 5th place out of 111 teams at the MU CSE Fest 2026 Inter University Programming Contest. We solved 4 problems in the 5-hour ICPC-style contest with a penalty of 482, and won a BDT 10,000 prize.",
+    image: "/image/achievements/mu-cse-fest-iupc-2026.webp",
+    officialLink: "https://www.progsity.io/en/contests/mu-cse-fest-2026-iupc?tab=standings",
+    tags: ["IUPC", "MU", "CSE Fest", "Top 10", "Team DU_Artemis"],
+    featured: true,
+    detailsFile: "mu-cse-fest-iupc-2026.ts",
+  },
 ];
