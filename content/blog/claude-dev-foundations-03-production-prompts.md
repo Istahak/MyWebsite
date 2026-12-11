@@ -1316,7 +1316,7 @@ Thinking block পান, কিন্তু **লেখা খালি।** �
 
 ## এরপর কী · What's next
 
-HaatBot-এর এখন একটা আসল system prompt আছে: পরিচয়, কারণসহ নিয়ম, tag করা policy আর Banglish উদাহরণ, schema-বাঁধা উত্তর, আর কঠিন হিসাবে thinking। কিন্তু সে এখনো order-এর আসল অবস্থা দেখতে পারে না। পরের post **Claude Dev Foundations #04: The Tool-Use Loop**-এ HaatBot দুটো tool পাবে, `get_order_status` আর `create_return`, আর আমরা দেখব tool-এর loop কীভাবে চলে।
+HaatBot-এর এখন একটা আসল system prompt আছে: পরিচয়, কারণসহ নিয়ম, tag করা policy আর Banglish উদাহরণ, schema-বাঁধা উত্তর, আর কঠিন হিসাবে thinking। কিন্তু সে এখনো order-এর আসল অবস্থা দেখতে পারে না। পরের post **[Claude Dev Foundations #04: The Tool-Use Loop](/blog/claude-dev-foundations-04-tool-use-loop)**-এ HaatBot দুটো tool পাবে, `get_order_status` আর `create_return`, আর আমরা দেখব tool-এর loop কীভাবে চলে।
 
 *In English: HaatBot now has a real system prompt; post #04 gives it tools, `get_order_status` and `create_return`, and walks through the tool-use loop.*
 
