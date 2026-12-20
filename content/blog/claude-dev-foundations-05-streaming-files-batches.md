@@ -1531,7 +1531,7 @@ fix: [] | retry: []
 
 ## এরপর কী · What's next
 
-HaatBot এখন stream-এর event জুড়ে উত্তর বানায়, ভাঙা stream সামলায়, ছবি আর PDF পড়ে, একবার upload করা file বারবার ব্যবহার করে, আর রাতের কাজ অর্ধেক দামে batch-এ পাঠায়। কিন্তু ঈদের ভিড়ে একটা chat অনেক লম্বা হয়ে যায়, আর পরের দিন HaatBot ভুলে যায় customer কী চেয়েছিল। পরের post **Claude Dev Foundations #06: Context and memory**-এ HaatBot লম্বা chat-এর context সামলাবে, আর একজন customer-এর নিয়মিত order মনে রাখবে।
+HaatBot এখন stream-এর event জুড়ে উত্তর বানায়, ভাঙা stream সামলায়, ছবি আর PDF পড়ে, একবার upload করা file বারবার ব্যবহার করে, আর রাতের কাজ অর্ধেক দামে batch-এ পাঠায়। কিন্তু ঈদের ভিড়ে একটা chat অনেক লম্বা হয়ে যায়, আর পরের দিন HaatBot ভুলে যায় customer কী চেয়েছিল। পরের post **[Claude Dev Foundations #06: Context and Memory](/blog/claude-dev-foundations-06-context-memory)**-এ HaatBot লম্বা chat-এর context সামলাবে, আর একজন customer-এর নিয়মিত order মনে রাখবে।
 
 *In English: HaatBot can now build replies from stream events, recover cut streams, read photos and PDFs, reuse uploaded files, and batch night work at half price; post #06 covers managing context in long Eid-rush chats and remembering a customer's usual order.*
 
