@@ -3,7 +3,7 @@ title: "Claude Dev Foundations #02: Talking to Claude"
 excerpt: "Your first Claude API call, shot prompting, streaming and async calls at volume, in Bangla and English, with diagrams, HaatBot code and quick quizzes."
 date: "2026-11-27"
 category: "Guide"
-tags: ["Claude Dev Foundations","Claude","CCDV-F","API","Bangla"]
+tags: ["Claude Dev Foundations","Claude","CCDV-F","API","Bangla","Applications and Integration","Prompt and Context Engineering"]
 published: true
 ---
 This is post #02 of **Claude Dev Foundations**, a series that follows Anthropic's Claude Certified Developer Foundations prep path. It finishes Course 1, MSO Foundations. **Talking to Claude comes down to four choices: how you send the request, how many examples you give, whether the reply streams, and how many calls run at once.** Post #01 explained what happens inside a call; this post makes the calls.
