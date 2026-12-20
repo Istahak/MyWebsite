@@ -3,7 +3,7 @@ title: "Claude Dev Foundations #03: Production Prompts"
 excerpt: "How to write a production system prompt, structure it with XML tags, limit and shape the output, fix a weak prompt, and set thinking effort, in Bangla and English, with diagrams, HaatBot code and quick quizzes."
 date: "2026-12-01"
 category: "Guide"
-tags: ["Claude Dev Foundations","Claude","CCDV-F","Prompt Engineering","Bangla"]
+tags: ["Claude Dev Foundations","Claude","CCDV-F","Prompt Engineering","Bangla","Prompt and Context Engineering","Model Selection and Optimization"]
 published: true
 ---
 This is post #03 of **Claude Dev Foundations**, a series that follows Anthropic's Claude Certified Developer Foundations prep path. It starts Course 2, Production-Grade Prompting, Agents & Tool Use. **A production prompt is a written job briefing: who Claude is, what it knows, what it must return, and how hard it should think.** Post #02 made the calls; this post decides what goes inside them.

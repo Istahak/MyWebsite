@@ -3,7 +3,7 @@ title: "Claude Dev Foundations #01: How Claude Works"
 excerpt: "Tokens, the context window, sampling and model choice, the four ideas behind every Claude API call, in Bangla and English, with diagrams, HaatBot code and quick quizzes."
 date: "2026-11-25"
 category: "Guide"
-tags: ["Claude Dev Foundations","Claude","CCDV-F","Tokens","Bangla"]
+tags: ["Claude Dev Foundations","Claude","CCDV-F","Tokens","Bangla","Model Selection and Optimization","Prompt and Context Engineering"]
 published: true
 ---
 This is post #01 of **Claude Dev Foundations**, a series that follows Anthropic's Claude Certified Developer Foundations prep path, one part at a time. It covers Course 1, MSO Foundations. **Every Claude API call rests on four ideas: tokens, a fixed context budget, sampling, and the model and effort you pick.** Get these right and cost, limits and odd replies stop being a surprise.

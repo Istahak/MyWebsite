@@ -3,7 +3,7 @@ title: "Claude Dev Foundations #04: The Tool-Use Loop"
 excerpt: "How to define tools, run the tool-use loop, order the message blocks, keep thinking across tool turns, and handle parallel calls, in Bangla and English, with diagrams, HaatBot code and quick quizzes."
 date: "2026-12-11"
 category: "Guide"
-tags: ["Claude Dev Foundations","Claude","CCDV-F","Tool Use","Bangla"]
+tags: ["Claude Dev Foundations","Claude","CCDV-F","Tool Use","Bangla","Tools and MCP","Agents and Workflows"]
 published: true
 ---
 This is post #04 of **Claude Dev Foundations**, a series that follows Anthropic's Claude Certified Developer Foundations prep path. It continues Course 2, Production-Grade Prompting, Agents & Tool Use. **Claude never runs a tool itself: it asks, your code runs the tool, and you send the result back, in a loop, until Claude has what it needs.** Post #03 gave HaatBot its briefing; this post gives it hands.
@@ -1527,7 +1527,7 @@ tool_choice={"type": "auto", "disable_parallel_tool_use": True},
 
 ## এরপর কী · What's next
 
-HaatBot এখন নিজে order খুঁজতে আর return খুলতে পারে: tool-এর পরিচয়পত্র, loop, block-এর ক্রম, tool-এর ফাঁকে ভাবা, আর একসাথে অনেক tool। কিন্তু সে এখনো শুধু লেখা পড়ে, আর উত্তর আসে একবারে। পরের post **Claude Dev Foundations #05: Streaming, files and batches**-এ HaatBot উত্তর stream করবে, ভাঙা আমের বাক্সের ছবি পড়বে, আর রাতের সব review একটা batch-এ পাঠাবে।
+HaatBot এখন নিজে order খুঁজতে আর return খুলতে পারে: tool-এর পরিচয়পত্র, loop, block-এর ক্রম, tool-এর ফাঁকে ভাবা, আর একসাথে অনেক tool। কিন্তু সে এখনো শুধু লেখা পড়ে, আর উত্তর আসে একবারে। পরের post **[Claude Dev Foundations #05: Streaming, Files and Batches](/blog/claude-dev-foundations-05-streaming-files-batches)**-এ HaatBot উত্তর stream করবে, ভাঙা আমের বাক্সের ছবি পড়বে, আর রাতের সব review একটা batch-এ পাঠাবে।
 
 *In English: HaatBot can now look up orders and open returns through the tool-use loop; post #05 adds streaming, reading a photo of a damaged mango box, and batching the night's reviews.*
 
