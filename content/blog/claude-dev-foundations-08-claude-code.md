@@ -1497,7 +1497,7 @@ Style-এর কাজ formatter আর linter-কে দিন, `PostToolUse` h
 
 ## এরপর কী · What's next
 
-HaatBot-এর repo এখন Claude Code-এর জন্য তৈরি। কাজ শুরু হয় দেখা আর plan দিয়ে। `.claude/settings.json` টাকার code আর secret আগলে রাখে। CLAUDE.md আর rule file জরুরি কথা মনে করায়, hook ব্যতিক্রমহীন নিয়ম মানায়, আর একটা reviewer নতুন চোখে refund-এর code পড়ে। পরের post **Claude Dev Foundations #09: Skills, Commands, Plugins**-এ বারবার করা কাজকে প্যাকেট করব: HaatBot-এর release notes লেখার একটা skill, যা Claude Code, API আর Agent SDK, তিন জায়গাতেই চলে।
+HaatBot-এর repo এখন Claude Code-এর জন্য তৈরি। কাজ শুরু হয় দেখা আর plan দিয়ে। `.claude/settings.json` টাকার code আর secret আগলে রাখে। CLAUDE.md আর rule file জরুরি কথা মনে করায়, hook ব্যতিক্রমহীন নিয়ম মানায়, আর একটা reviewer নতুন চোখে refund-এর code পড়ে। পরের post [Claude Dev Foundations #09: Skills, Commands, Plugins](/blog/claude-dev-foundations-09-skills-commands-plugins)-এ বারবার করা কাজকে প্যাকেট করব: HaatBot-এর release notes লেখার একটা skill, যা Claude Code, API আর Agent SDK, তিন জায়গাতেই চলে।
 
 *In English: the HaatBot repo is ready for Claude Code, with a plan-first habit, permission rules around money and secrets, a short CLAUDE.md, tested hooks and a read-only reviewer; post #09 packages a repeated workflow as a skill, a command and a plugin.*
 
