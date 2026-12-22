@@ -1574,7 +1574,7 @@ def safe_path(customer_id, claude_path):
 
 ## এরপর কী · What's next
 
-HaatBot এখন প্রতি turn-এ নিজের context মাপে, লম্বা chat-এর পুরোনো অংশের সারাংশ রাখে, পুরোনো tool result সরায়, পড়ার-ভারী কাজ subagent-কে দেয়, আর প্রতিটা customer-এর নিয়মিত order নিজের খাতায় মনে রাখে। কিন্তু এখন পর্যন্ত সে শুধু তথ্য দেয়। Refund-এর মতো টাকার কাজ, যেটা ফেরানো যায় না, সে কি নিজে করবে? পরের post **Claude Dev Foundations #07: A Production Agent**-এ HaatBot একটা refund agent হবে, যে bKash refund-এর আগে মানুষের অনুমতির জন্য থামে।
+HaatBot এখন প্রতি turn-এ নিজের context মাপে, লম্বা chat-এর পুরোনো অংশের সারাংশ রাখে, পুরোনো tool result সরায়, পড়ার-ভারী কাজ subagent-কে দেয়, আর প্রতিটা customer-এর নিয়মিত order নিজের খাতায় মনে রাখে। কিন্তু এখন পর্যন্ত সে শুধু তথ্য দেয়। Refund-এর মতো টাকার কাজ, যেটা ফেরানো যায় না, সে কি নিজে করবে? পরের post **[Claude Dev Foundations #07: A Production Agent](/blog/claude-dev-foundations-07-production-agent)**-এ HaatBot একটা refund agent হবে, যে bKash refund-এর আগে মানুষের অনুমতির জন্য থামে।
 
 *In English: HaatBot now measures its context every turn, compacts long chats, clears old tool results, hands reading-heavy work to subagents, and remembers each customer's usual order; post #07 builds a production refund agent that stops for human approval before a bKash refund.*
 
