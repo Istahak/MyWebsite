@@ -1347,7 +1347,7 @@ Chapter 3-এর অন্য দুই পথেও এই পাহারা �
 
 ## এরপর কী · What's next
 
-HaatBot এখন বোঝে কোন কাজে workflow যথেষ্ট আর কোথায় agent লাগে। Refund agent প্রতি ধাপে আসল তথ্য দেখে, সীমার মধ্যে থাকে, নিজের পথে চলে, আর টাকা পাঠানোর আগে থামে, যাতে Haat-এর একজন কর্মী সিদ্ধান্ত নেন। এখানেই Course 2 শেষ। পরের post **Claude Dev Foundations #08: Working with Claude Code**-এ Course 3 শুরু: HaatBot-এর repo Claude Code দিয়ে কাজের জন্য সাজাব। থাকবে explore, plan, code; permission mode; AI-র লেখা code review; আর CLAUDE.md, rules, hooks ও subagent।
+HaatBot এখন বোঝে কোন কাজে workflow যথেষ্ট আর কোথায় agent লাগে। Refund agent প্রতি ধাপে আসল তথ্য দেখে, সীমার মধ্যে থাকে, নিজের পথে চলে, আর টাকা পাঠানোর আগে থামে, যাতে Haat-এর একজন কর্মী সিদ্ধান্ত নেন। এখানেই Course 2 শেষ। পরের post [Claude Dev Foundations #08: Working with Claude Code](/blog/claude-dev-foundations-08-claude-code)-এ Course 3 শুরু: HaatBot-এর repo Claude Code দিয়ে কাজের জন্য সাজাব। থাকবে explore, plan, code; permission mode; AI-র লেখা code review; আর CLAUDE.md, rules, hooks ও subagent।
 
 *In English: HaatBot now picks workflows or agents by the task, runs a bounded refund agent on the right path, and stops for a staff member before any bKash refund; post #08 starts Course 3 by setting up the HaatBot repo for Claude Code.*
 
