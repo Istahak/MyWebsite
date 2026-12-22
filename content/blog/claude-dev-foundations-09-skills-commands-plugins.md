@@ -1511,7 +1511,7 @@ print("".join(block.text for block in response.content if block.type == "text"))
 
 ## এরপর কী · What's next
 
-HaatBot-এর release notes এখন আর কারো মাথায় আটকে নেই। নিয়মটা একটা skill-এ, শুরুটা `/release`-এ, আর পুরো প্যাকেটটা একটা plugin-এ, সাথে phone number-এর hook-ও। একই folder Claude Code, Agent SDK আর API, তিন জায়গাতেই চলে, আর শেষ কথাটা বলে একটা checker। তবে Claude এখনো শুধু repo-র ভেতরটা দেখে। পরের post **Claude Dev Foundations #10: MCP and Enterprise Links**-এ দরজা খুলব: Haat-এর order আর stock-এর তথ্যের জন্য একটা MCP server বানাব, আর দেখব কোম্পানির system-এ নিরাপদে কীভাবে যুক্ত হতে হয়।
+HaatBot-এর release notes এখন আর কারো মাথায় আটকে নেই। নিয়মটা একটা skill-এ, শুরুটা `/release`-এ, আর পুরো প্যাকেটটা একটা plugin-এ, সাথে phone number-এর hook-ও। একই folder Claude Code, Agent SDK আর API, তিন জায়গাতেই চলে, আর শেষ কথাটা বলে একটা checker। তবে Claude এখনো শুধু repo-র ভেতরটা দেখে। পরের post [Claude Dev Foundations #10: MCP and Enterprise Links](/blog/claude-dev-foundations-10-mcp-enterprise)-এ দরজা খুলব: Haat-এর order আর stock-এর তথ্যের জন্য একটা MCP server বানাব, আর দেখব কোম্পানির system-এ নিরাপদে কীভাবে যুক্ত হতে হয়।
 
 *In English: the release notes job now lives in a skill, starts with a command, travels in a plugin and runs in three places with a checker as the final word; post #10 connects Claude to Haat's order and stock data through an MCP server.*
 
