@@ -1589,7 +1589,7 @@ Nusrat চান না কেউ অচেনা server জুড়ুক। �
 
 ## এরপর কী · What's next
 
-Haat-এর order আর stock এখন এক জায়গায়। HaatBot, Nusrat-এর Claude Desktop আর Rahim-এর Claude Code একই server থেকে জানতে পারে, আর কে কী করতে পারবে সেটা server নিজে দেখে। এখানেই Course 3 শেষ। HaatBot এখন অনেক কিছু পারে, কিন্তু **সে কি যথেষ্ট ভালো?** "মনে হচ্ছে ঠিকই আছে" দিয়ে release হয় না। পরের post **Claude Dev Foundations #11: Evals That Define Done**-এ ৫০টা আসল ধরনের Banglish অভিযোগ দিয়ে একটা পরীক্ষা বানাব, যেটা পাশ না করলে HaatBot বের হবে না।
+Haat-এর order আর stock এখন এক জায়গায়। HaatBot, Nusrat-এর Claude Desktop আর Rahim-এর Claude Code একই server থেকে জানতে পারে, আর কে কী করতে পারবে সেটা server নিজে দেখে। এখানেই Course 3 শেষ। HaatBot এখন অনেক কিছু পারে, কিন্তু **সে কি যথেষ্ট ভালো?** "মনে হচ্ছে ঠিকই আছে" দিয়ে release হয় না। পরের post [Claude Dev Foundations #11: Evals That Define Done](/blog/claude-dev-foundations-11-evals)-এ ৫০টা আসল ধরনের Banglish অভিযোগ দিয়ে একটা পরীক্ষা বানাব, যেটা পাশ না করলে HaatBot বের হবে না।
 
 *In English: Haat's order and stock data now live behind one server that decides who may do what, which closes Course 3; post #11 asks whether HaatBot is good enough to release, and answers with a test set of 50 Banglish complaints.*
 
